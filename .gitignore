@@ -1,3 +1,6 @@
+# ── Lokale Umgebungsvariablen ─────────────────────────────────
+.env
+
 # ── Maven / Java ──────────────────────────────────────────────
 backend/target/
 backend/*.class
